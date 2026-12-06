@@ -7,5 +7,5 @@
       "loot_table_id": "minecraft:chests/shipwreck_supply"
     }
   ],
-  "lootTable": "delighto_flight:chests/add_loot_copper_thunder_fruit"
+  "table": "delighto_flight:chests/add_loot_copper_thunder_fruit"
 }
