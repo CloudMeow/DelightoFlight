@@ -212,7 +212,7 @@ public class DFItems {
     public static final RegistryObject<Item> SPARKTRICITY_SODA = ITEMS.register("sparktricity_soda",
             ()-> new DrinkableItem(drinkItem().food(DFFoodValue.SPARKTRICITY_SODA), true, false));
     public static final RegistryObject<Item> RABBISH_JUICE = ITEMS.register("rabbish_juice",
-            ()-> new DrinkableItem(drinkItem().food(DFFoodValue.RABBISH_JUICE), true, false));
+            ()-> new DrinkableItem(new Item.Properties().food(DFFoodValue.RABBISH_JUICE), true, false));
     public static final RegistryObject<Item> COOK_BOOK = ITEMS.register("cook_book",
             ()-> new CookBook(new Item.Properties().stacksTo(1)));
     public static final RegistryObject<Item> CLEAR_HORN = ITEMS.register("clear_horn",
